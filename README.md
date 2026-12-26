@@ -8,12 +8,13 @@
 2. [Project Objectives](#project-objectives)
 3. [Tools & Technologies](#tools--technologies)
 4. [Dataset](#dataset)
-5. [Key Performance Indicators (KPIs)](#key-performance-indicators-kpis)
-6. [Key Findings](#key-findings)
-7. [Recommendations](#recommendations)
-8. [Project Structure](#project-structure)
-9. [Conclusion](#conclusion)
-10. [Project Details](#project-details)
+5. [Project Files & Access](#project-files--access)
+6. [Key Performance Indicators (KPIs)](#key-performance-indicators-kpis)
+7. [Key Findings](#key-findings)
+8. [Recommendations](#recommendations)
+9. [Project Structure](#project-structure)
+10. [Conclusion](#conclusion)
+11. [Project Details](#project-details)
 
 ## Project Overview
 
@@ -52,6 +53,16 @@ The project uses two CSV files:
 **Analysis Period:** October 1–31, 2026.
 
 *Note: The dataset contains synthetic practice data.*
+
+## Project Files & Access
+
+Access the project resources below:
+
+- [Jupyter Notebook – Web Traffic Analysis](notebooks/web_traffic_analysis.ipynb)
+- [Web Sessions Dataset](data/web_sessions.csv)
+- [Page Views Dataset](data/page_views.csv)
+- [Final Project Report](reports/Web_Traffic_Analytics_Report.docx)
+
 
 ## Key Performance Indicators (KPIs)
 
