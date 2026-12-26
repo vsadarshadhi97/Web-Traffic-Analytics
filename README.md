@@ -56,13 +56,12 @@ The project uses two CSV files:
 
 ## Project Files & Access
 
-Access the project resources below:
+Access the complete project resources below:
 
-- [Jupyter Notebook – Web Traffic Analysis](notebooks/web_traffic_analysis.ipynb)
-- [Web Sessions Dataset](data/web_sessions.csv)
-- [Page Views Dataset](data/page_views.csv)
-- [Final Project Report](reports/Web_Traffic_Analytics_Report.docx)
-
+- [Jupyter Notebook – Web Traffic Analysis](web_traffic_analysis.ipynb)
+- [Web Sessions Dataset](web_sessions.csv)
+- [Page Views Dataset](page_views.csv)
+- [Final Project Report](Web_Traffic_Analytics_Report.docx)
 
 ## Key Performance Indicators (KPIs)
 
@@ -97,15 +96,11 @@ Access the project resources below:
 ```text
 Web-Traffic-Analytics/
 │
-├── data/
-│   ├── web_sessions.csv
-│   └── page_views.csv
-│
-├── notebooks/
-│   └── web_traffic_analysis.ipynb
-│
-└── reports/
-    └── Web_Traffic_Analytics_Report.docx
+├── README.md
+├── Web_Traffic_Analytics_Report.docx
+├── page_views.csv
+├── web_sessions.csv
+└── web_traffic_analysis.ipynb
 ```
 
 ## Conclusion
